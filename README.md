@@ -1,5 +1,7 @@
 # Movie Watchlist React Native Mobile Application
 
+[![Mobile Watchlist CI Build](https://github.com/mnaser12/Movie-Watchlist-Mobile-App/actions/workflows/ci.yml/badge.svg)](https://github.com/mnaser12/Movie-Watchlist-Mobile-App/actions/workflows/ci.yml)
+
 A cross platform **Movie Watchlist Mobile Application** built with **React Native (TypeScript)** for **Android** (with optional web preview support), backed by an **ASP.NET Core Web API** and an **Oracle Database** powered by **PL SQL stored procedures**.
 
 ---
