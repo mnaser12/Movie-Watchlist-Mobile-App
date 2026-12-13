@@ -1,4 +1,4 @@
-# Movie Watchlist React Native Mobile Application
+# Movie Watchlist Mobile Application
 
 [![Mobile Watchlist CI Build](https://github.com/mnaser12/Movie-Watchlist-Mobile-App/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mnaser12/Movie-Watchlist-Mobile-App/actions/workflows/ci.yml)
 
