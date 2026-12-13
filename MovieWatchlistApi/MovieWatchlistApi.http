@@ -1,0 +1,6 @@
+@MovieWatchlistApi_HostAddress = http://localhost:5276
+
+GET {{MovieWatchlistApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

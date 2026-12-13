@@ -1,0 +1,32 @@
+﻿# Secrets & local configuration
+**/appsettings.json
+**/appsettings.Development.json
+.env
+.env.local
+
+# .NET build outputs
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Node / React Native / Vite
+**/node_modules/
+**/dist/
+npm-debug.log*
+yarn-error.log*
+
+# Android / Gradle / C++
+**/android/build/
+**/android/app/build/
+**/android/.gradle/
+**/android/app/.cxx/
+*.apk
+*.aab
+local.properties
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
