@@ -72,8 +72,3 @@ Start an Android Emulator (or connect an Android device with USB debugging enabl
 *(Optional web browser preview is also supported via start-all.ps1.)*
 
 ---
-
-## App Screenshots and CRUD Flows
-
-* **Screenshots folder** — Captures of all four mobile screens (Movies List, Add Movie, Movie Details, Edit Movie).
-* **CRUD Operations folder** — Step by step captures demonstrating Create, Read, Update, and Delete operations synced with Oracle Database.
